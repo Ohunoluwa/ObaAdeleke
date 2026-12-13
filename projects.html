@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Oba-Adeleke Ohunoluwa Elias</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="projects.css">
+</head>
+<body>
+
+    <!-- === HEADER === -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html#home" class="logo">O<span class="accent-green">E</span></a>
+
+            <nav class="desktop-nav">
+                <ul class="nav-links">
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="projects.html" class="active">Projects</a></li>
+                    <li><a href="index.html#services">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+
+                    <li class="mobile-cv-item">
+                        <a href="Oba_Adeleke_CV.pdf" download class="mobile-cv-btn">
+                            Download CV <i class="ph ph-download-simple"></i>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="Oba_Adeleke_CV.pdf" download class="btn btn-outline-light">
+                    Download CV <i class="ph ph-download-simple"></i>
+                </a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- === VIEW SWITCHER TOGGLE === -->
+    <div class="view-switcher-container" data-aos="fade-down">
+        <div class="view-switcher">
+            <button class="switch-btn active" data-target="data-view">
+                <i class="ph ph-chart-bar"></i> Data Analysis
+            </button>
+            <button class="switch-btn" data-target="frontend-view">
+                <i class="ph ph-code"></i> Front-End
+            </button>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         VIEW 1: DATA ANALYSIS (Light Main Context)
+         ========================================== -->
+    <div id="data-view" class="portfolio-view active-view">
+        
+        <!-- Data Hero -->
+        <section class="projects-hero">
+            <div class="container hero-grid">
+                <div class="hero-left" data-aos="fade-right">
+                    <div class="breadcrumbs">
+                        <a href="index.html#home">Home</a> <i class="ph ph-caret-right"></i> 
+                        <a href="projects.html">Projects</a> <i class="ph ph-caret-right"></i> 
+                        <span class="current">Data Analysis</span>
+                    </div>
+                    <h1 class="hero-title">Data Analysis <span class="accent-green">Projects</span></h1>
+                    <p class="hero-desc">Explore a collection of end-to-end data analysis projects where I uncover insights, build dashboards and tell stories with data.</p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <i class="ph ph-briefcase"></i>
+                            <div><h4>8+</h4><p>Projects<br>Completed</p></div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="ph ph-database"></i>
+                            <div><h4>6+</h4><p>Datasets<br>Analyzed</p></div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="ph ph-chart-line-up"></i>
+                            <div><h4>15+</h4><p>Dashboards<br>Built</p></div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="ph ph-users"></i>
+                            <div><h4>100%</h4><p>Client<br>Satisfaction</p></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dashboard Mockup -->
+                <div class="hero-right" data-aos="fade-left" data-aos-delay="150">
+                    <div class="dashboard-mockup" id="salesDashboard">
+                        <div class="dash-header">
+                            <div class="dash-title">
+                                <i class="ph ph-chart-line-up"></i>
+                                <span>Sales Overview</span>
+                            </div>
+                            <div class="live-indicator">
+                                <span class="live-dot"></span>
+                                <span>Live</span>
+                            </div>
+                        </div>
+
+                        <!-- KPI Row -->
+                        <div class="kpi-grid">
+                            <div class="kpi-card" style="--delay: 0.1s;">
+                                <span class="kpi-label">Total Revenue</span>
+                                <h4 class="kpi-value" data-target="248.4" data-prefix="$" data-suffix="K" data-decimals="1">$0.0K</h4>
+                                <span class="kpi-trend positive"><i class="ph ph-trend-up"></i> +24.8% vs last year</span>
+                            </div>
+
+                            <div class="kpi-card" style="--delay: 0.25s;">
+                                <span class="kpi-label">Total Orders</span>
+                                <h4 class="kpi-value" data-target="1489" data-prefix="" data-suffix="" data-decimals="0">0</h4>
+                                <span class="kpi-trend positive"><i class="ph ph-trend-up"></i> +18.6% vs last year</span>
+                            </div>
+
+                            <div class="kpi-card" style="--delay: 0.4s;">
+                                <span class="kpi-label">Avg. Order Value</span>
+                                <h4 class="kpi-value" data-target="166.89" data-prefix="$" data-suffix="" data-decimals="2">$0.00</h4>
+                                <span class="kpi-trend positive"><i class="ph ph-trend-up"></i> +12.4% vs last year</span>
+                            </div>
+                        </div>
+
+                        <!-- Charts Row -->
+                        <div class="dash-charts-grid">
+                            <!-- Animated Revenue Trend Line -->
+                            <div class="dash-chart-box trend-box">
+                                <div class="chart-box-header">
+                                    <span class="chart-box-title">Revenue Trend</span>
+                                    <span class="chart-range">Jan – Jun</span>
+                                </div>
+                                <svg class="trend-svg" viewBox="0 0 280 95" preserveAspectRatio="none">
+                                    <defs>
+                                        <linearGradient id="revenueAreaGrad" x1="0" y1="0" x2="0" y2="1">
+                                            <stop offset="0%" stop-color="#22c55e" stop-opacity="0.32" />
+                                            <stop offset="100%" stop-color="#22c55e" stop-opacity="0.0" />
+                                        </linearGradient>
+                                    </defs>
+                                    <!-- Subtle horizontal gridlines -->
+                                    <line x1="0" y1="22" x2="280" y2="22" class="grid-line" />
+                                    <line x1="0" y1="50" x2="280" y2="50" class="grid-line" />
+                                    <line x1="0" y1="78" x2="280" y2="78" class="grid-line" />
+
+                                    <!-- Shaded gradient area -->
+                                    <path class="trend-area" d="M 6 76 C 48 70, 66 48, 102 52 C 138 56, 158 30, 196 34 C 230 37, 250 18, 274 14 L 274 88 L 6 88 Z" fill="url(#revenueAreaGrad)" />
+
+                                    <!-- Self-drawing trend curve -->
+                                    <path class="trend-line" pathLength="100" d="M 6 76 C 48 70, 66 48, 102 52 C 138 56, 158 30, 196 34 C 230 37, 250 18, 274 14" />
+
+                                    <!-- Pulsing active endpoint -->
+                                    <circle class="trend-endpoint-ring" cx="274" cy="14" r="7" />
+                                    <circle class="trend-endpoint" cx="274" cy="14" r="3.5" />
+                                </svg>
+                            </div>
+
+                            <!-- Animated Donut Chart -->
+                            <div class="dash-chart-box category-box">
+                                <span class="chart-box-title">Revenue by Category</span>
+                                <div class="donut-wrapper">
+                                    <svg class="donut-svg" viewBox="0 0 100 100">
+                                        <circle class="donut-track" cx="50" cy="50" r="36" />
+                                        <circle class="donut-segment electronics" cx="50" cy="50" r="36" style="--target-dash: 144.8 226.2; --offset: 0;" />
+                                        <circle class="donut-segment fashion" cx="50" cy="50" r="36" style="--target-dash: 81.4 226.2; --offset: -144.8;" />
+                                    </svg>
+                                    <ul class="donut-legend">
+                                        <li><span class="legend-dot green"></span>Electronics <strong>64%</strong></li>
+                                        <li><span class="legend-dot indigo"></span>Fashion <strong>36%</strong></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Data Main Content -->
+        <main class="projects-main bg-light">
+            <div class="container main-layout">
+                <!-- Sidebar -->
+                <aside class="sidebar-filters" data-aos="fade-right">
+                    <div class="filter-header"><h3>Filter Projects</h3></div>
+                    <div class="search-box"><input type="text" placeholder="Search projects..."><i class="ph ph-magnifying-glass"></i></div>
+                    
+                    <div class="filter-group data-category-filters">
+                        <h4>CATEGORIES</h4>
+                        <label class="custom-radio active"><input type="radio" name="category" checked><span class="radio-mark"></span><span class="label-text">All Projects</span><span class="count">12</span></label>
+                        <label class="custom-radio"><input type="radio" name="category"><span class="radio-mark"></span><span class="label-text">Data Analysis</span><span class="count">8</span></label>
+                        <label class="custom-radio"><input type="radio" name="category"><span class="radio-mark"></span><span class="label-text">Data Visualization</span><span class="count">6</span></label>
+                        <label class="custom-radio"><input type="radio" name="category"><span class="radio-mark"></span><span class="label-text">Machine Learning</span><span class="count">4</span></label>
+                        <label class="custom-radio"><input type="radio" name="category"><span class="radio-mark"></span><span class="label-text">SQL Projects</span><span class="count">5</span></label>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <h4>TOOLS USED</h4>
+                        <label class="custom-checkbox"><input type="checkbox"><span class="check-mark"></span><span class="label-text">Python</span><span class="count">7</span></label>
+                        <label class="custom-checkbox"><input type="checkbox"><span class="check-mark"></span><span class="label-text">SQL</span><span class="count">6</span></label>
+                        <label class="custom-checkbox"><input type="checkbox"><span class="check-mark"></span><span class="label-text">Tableau</span><span class="count">6</span></label>
+                        <label class="custom-checkbox"><input type="checkbox"><span class="check-mark"></span><span class="label-text">Power BI</span><span class="count">4</span></label>
+                        <label class="custom-checkbox"><input type="checkbox"><span class="check-mark"></span><span class="label-text">Excel</span><span class="count">5</span></label>
+                        <label class="custom-checkbox"><input type="checkbox"><span class="check-mark"></span><span class="label-text">Pandas</span><span class="count">7</span></label>
+                        <label class="custom-checkbox"><input type="checkbox"><span class="check-mark"></span><span class="label-text">Others</span><span class="count">3</span></label>
+                    </div>
+                    <button class="btn btn-outline-dark clear-btn">Clear Filters <i class="ph ph-funnel-x"></i></button>
+                </aside>
+
+                <!-- Feed -->
+                <div class="projects-feed">
+                    <div class="feed-top-bar" data-aos="fade-up">
+                        <div class="pill-nav data-pills">
+                            <button class="pill active">All Projects</button>
+                            <button class="pill">Data Analysis</button>
+                            <button class="pill">Data Visualization</button>
+                            <button class="pill">Machine Learning</button>
+                            <button class="pill">SQL Projects</button>
+                        </div>
+                        <div class="sort-dropdown">Sort by: <strong>Latest</strong> <i class="ph ph-caret-down"></i></div>
+                    </div>
+
+                    <div class="project-list" id="data-project-list">
+                        
+                        <!-- Data Project 1 -->
+                        <article class="project-list-card light-card" data-aos="fade-up">
+                            <div class="card-image placeholder-img-dark" style="background-image: repeating-linear-gradient(45deg, #0f172a 25%, transparent 25%, transparent 75%, #0f172a 75%, #0f172a), repeating-linear-gradient(45deg, #0f172a 25%, #1e293b 25%, #1e293b 75%, #0f172a 75%, #0f172a);"></div>
+                            <div class="card-content">
+                                <div class="card-header-top">
+                                    <span class="badge data-badge">Data Analysis</span>
+                                    <span class="badge data-badge">Data Visualization</span>
+                                    <span class="badge data-badge">SQL Projects</span>
+                                    <button class="bookmark-btn"><i class="ph ph-bookmark-simple"></i></button>
+                                </div>
+                                <h3>Sales Performance Dashboard</h3>
+                                <p>Analyzed sales data to identify revenue trends, top-performing products, and regional performance for better business decisions.</p>
+                                <div class="card-tools">
+                                    <span class="tool-tag"><i class="ph-fill ph-file-code"></i> Python</span>
+                                    <span class="tool-tag"><i class="ph-fill ph-database"></i> SQL</span>
+                                    <span class="tool-tag"><i class="ph-fill ph-chart-pie-slice"></i> Tableau</span>
+                                    <span class="year">2024</span>
+                                </div>
+                                <div class="card-actions">
+                                    <a href="#" class="action-link">View Case Study <i class="ph ph-arrow-right"></i></a>
+                                    <a href="#" class="action-link outline">Live Dashboard <i class="ph ph-arrow-up-right"></i></a>
+                                    <button class="share-btn"><i class="ph ph-export"></i></button>
+                                </div>
+                            </div>
+                        </article>
+                        
+                        <!-- Data Project 2 -->
+                        <article class="project-list-card light-card" data-aos="fade-up" data-aos-delay="100">
+                            <div class="card-image placeholder-img-dark" style="background-image: repeating-linear-gradient(45deg, #022c22 25%, transparent 25%, transparent 75%, #022c22 75%, #022c22), repeating-linear-gradient(45deg, #022c22 25%, #064e3b 25%, #064e3b 75%, #022c22 75%, #022c22);"></div>
+                            <div class="card-content">
+                                <div class="card-header-top">
+                                    <span class="badge data-badge">Data Analysis</span>
+                                    <span class="badge data-badge">Machine Learning</span>
+                                    <span class="badge data-badge">SQL Projects</span>
+                                    <span class="badge data-badge">Data Visualization</span>
+                                    <button class="bookmark-btn"><i class="ph ph-bookmark-simple"></i></button>
+                                </div>
+                                <h3>MaizeWatch: Drought Intelligence</h3>
+                                <p>Analyzed rainfall and drought patterns to generate planting signals and help farmers make informed decisions.</p>
+                                <div class="card-tools">
+                                    <span class="tool-tag"><i class="ph-fill ph-file-code"></i> Python</span>
+                                    <span class="tool-tag"><i class="ph-fill ph-chart-line-up"></i> Prophet</span>
+                                    <span class="tool-tag"><i class="ph-fill ph-table"></i> Pandas</span>
+                                    <span class="year">2024</span>
+                                </div>
+                                <div class="card-actions">
+                                    <a href="#" class="action-link">View Case Study <i class="ph ph-arrow-right"></i></a>
+                                    <a href="#" class="action-link outline">View Details <i class="ph ph-arrow-up-right"></i></a>
+                                    <button class="share-btn"><i class="ph ph-export"></i></button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Data Project 3 -->
+                        <article class="project-list-card light-card" data-aos="fade-up" data-aos-delay="200">
+                            <div class="card-image placeholder-img-light"></div>
+                            <div class="card-content">
+                                <div class="card-header-top">
+                                    <span class="badge data-badge">Data Analysis</span>
+                                    <span class="badge data-badge">Machine Learning</span>
+                                    <span class="badge data-badge">SQL Projects</span>
+                                    <button class="bookmark-btn"><i class="ph ph-bookmark-simple"></i></button>
+                                </div>
+                                <h3>Customer Churn Analysis</h3>
+                                <p>Exploratory analysis to understand customer behavior, churn patterns and key factors affecting customer retention.</p>
+                                <div class="card-tools">
+                                    <span class="tool-tag"><i class="ph-fill ph-file-code"></i> Python</span>
+                                    <span class="tool-tag"><i class="ph-fill ph-database"></i> SQL</span>
+                                    <span class="tool-tag"><i class="ph-fill ph-chart-bar"></i> Power BI</span>
+                                    <span class="year">2023</span>
+                                </div>
+                                <div class="card-actions">
+                                    <a href="#" class="action-link">View Case Study <i class="ph ph-arrow-right"></i></a>
+                                    <a href="#" class="action-link outline">View Dashboard <i class="ph ph-arrow-up-right"></i></a>
+                                    <button class="share-btn"><i class="ph ph-export"></i></button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Data Project 4 -->
+                        <article class="project-list-card light-card" data-aos="fade-up" data-aos-delay="300">
+                            <div class="card-image placeholder-img-light"></div>
+                            <div class="card-content">
+                                <div class="card-header-top">
+                                    <span class="badge data-badge">Data Analysis</span>
+                                    <span class="badge data-badge">Data Visualization</span>
+                                    <span class="badge data-badge">SQL Projects</span>
+                                    <button class="bookmark-btn"><i class="ph ph-bookmark-simple"></i></button>
+                                </div>
+                                <h3>E-commerce Customer Analysis</h3>
+                                <p>Deep analysis of customer purchasing behavior, segmentation, and lifetime value to optimize marketing strategies.</p>
+                                <div class="card-tools">
+                                    <span class="tool-tag"><i class="ph-fill ph-microsoft-excel-logo"></i> Excel</span>
+                                    <span class="tool-tag"><i class="ph-fill ph-database"></i> SQL</span>
+                                    <span class="tool-tag"><i class="ph-fill ph-chart-pie-slice"></i> Tableau</span>
+                                    <span class="year">2023</span>
+                                </div>
+                                <div class="card-actions">
+                                    <a href="#" class="action-link">View Case Study <i class="ph ph-arrow-right"></i></a>
+                                    <a href="#" class="action-link outline">View Details <i class="ph ph-arrow-up-right"></i></a>
+                                    <button class="share-btn"><i class="ph ph-export"></i></button>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Pagination -->
+                    <div class="pagination mt-4">
+                        <button class="page-btn"><i class="ph ph-arrow-left"></i></button>
+                        <button class="page-btn active">1</button>
+                        <button class="page-btn">2</button>
+                        <button class="page-btn"><i class="ph ph-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Bottom CTA -->
+            <section class="bottom-cta container mt-4" data-aos="zoom-in">
+                <div class="cta-card dark-panel">
+                    <div class="cta-left">
+                        <div class="cta-icon-box"><i class="ph ph-envelope-open"></i></div>
+                        <div class="cta-text"><h3 style="color:white;">Have a data project in mind?</h3><p>Let's work together to turn your data into powerful insights.</p></div>
+                    </div>
+                    <a href="contact.html" class="btn btn-primary">Get In Touch <i class="ph ph-paper-plane-tilt"></i></a>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- ==========================================
+         VIEW 2: FRONT-END (Dark Main Context)
+         ========================================== -->
+    <div id="frontend-view" class="portfolio-view" style="display: none;">
+        
+        <!-- Front-End Hero -->
+        <section class="projects-hero">
+            <div class="container hero-grid">
+                <div class="hero-left" data-aos="fade-right">
+                    <div class="breadcrumbs">
+                        <a href="index.html#home">Home</a> <i class="ph ph-caret-right"></i> 
+                        <a href="projects.html">Projects</a> <i class="ph ph-caret-right"></i> 
+                        <span class="current" style="color: var(--accent-green);">Front-End Development</span>
+                    </div>
+                    <h1 class="hero-title">Front-End<br>Development <span class="accent-green">Projects.</span></h1>
+                    <p class="hero-desc">A collection of responsive, accessible and user-friendly web projects built with modern front-end technologies.</p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <i class="ph ph-code"></i>
+                            <div><h4>10+</h4><p>Projects Built</p></div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="ph ph-users"></i>
+                            <div><h4>8+</h4><p>Happy Clients</p></div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="ph ph-star"></i>
+                            <div><h4>100%</h4><p>Client Satisfaction</p></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Laptop Mockup -->
+                <div class="hero-right" data-aos="fade-left" data-aos-delay="150">
+                    <div class="fe-workbench" id="frontendShowcase">
+                        <!-- Window Top Bar -->
+                        <div class="wb-header">
+                            <div class="wb-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <div class="wb-tab">
+                                <i class="ph ph-file-code"></i>
+                                <span>InteractiveCard.js</span>
+                            </div>
+                            <div class="live-indicator">
+                                <span class="live-dot"></span>
+                                <span>60 FPS</span>
+                            </div>
+                        </div>
+
+                        <!-- Split Editor + Live Preview -->
+                        <div class="wb-body">
+                            <!-- Left: Live Code Pane -->
+                            <div class="wb-code-pane">
+                                <div class="code-line" style="--line-delay: 0.15s;">
+                                    <span class="ln">1</span>
+                                    <span><em class="tok-kw">const</em> ui = <em class="tok-fn">createCard</em>({</span>
+                                </div>
+                                <div class="code-line" style="--line-delay: 0.55s;">
+                                    <span class="ln">2</span>
+                                    <span>&nbsp;&nbsp;theme: <em class="tok-str">"emerald"</em>,</span>
+                                </div>
+                                <div class="code-line" style="--line-delay: 0.95s;">
+                                    <span class="ln">3</span>
+                                    <span>&nbsp;&nbsp;active: <em class="tok-bool">true</em>,</span>
+                                </div>
+                                <div class="code-line" style="--line-delay: 1.35s;">
+                                    <span class="ln">4</span>
+                                    <span>&nbsp;&nbsp;responsive: <em class="tok-bool">true</em></span>
+                                </div>
+                                <div class="code-line" style="--line-delay: 1.75s;">
+                                    <span class="ln">5</span>
+                                    <span>});<span class="code-cursor"></span></span>
+                                </div>
+                            </div>
+
+                            <!-- Right: Live Rendered UI Preview -->
+                            <div class="wb-preview-pane">
+                                <div class="preview-card">
+                                    <div class="preview-card-top">
+                                        <div class="preview-avatar">
+                                            <i class="ph ph-sparkle"></i>
+                                        </div>
+                                        <div class="preview-meta">
+                                            <span class="preview-title">UI Component</span>
+                                            <span class="preview-sub">Interactive State</span>
+                                        </div>
+                                        <div class="preview-switch">
+                                            <span class="switch-knob"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="preview-progress-wrap">
+                                        <div class="preview-progress-labels">
+                                            <span>Bundle &amp; Render</span>
+                                            <span class="fe-score-val" data-target="100" data-suffix="%">0%</span>
+                                        </div>
+                                        <div class="preview-progress-track">
+                                            <div class="preview-progress-fill"></div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Web Vitals Strip -->
+                                <div class="vitals-row">
+                                    <div class="vital-pill" style="--v-delay: 0.35s;">
+                                        <i class="ph ph-lightning"></i>
+                                        <span>Perf <strong class="fe-score-val" data-target="100">0</strong></span>
+                                    </div>
+                                    <div class="vital-pill" style="--v-delay: 0.5s;">
+                                        <i class="ph ph-devices"></i>
+                                        <span>100% Fluid</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Front-End Main Content -->
+        <main class="projects-main bg-dark">
+            <div class="container">
+                
+                <!-- Top Filters -->
+                <div class="feed-top-bar frontend-bar" data-aos="fade-up">
+                    <div class="pill-nav fe-pills">
+                        <button class="pill active pill-green">All Projects</button>
+                        <button class="pill pill-dark" data-filter="Web Apps">Web Apps</button>
+                        <button class="pill pill-dark" data-filter="Websites">Websites</button>
+                    </div>
+                    <div class="sort-dropdown text-light">Sort by: <strong>Latest</strong> <i class="ph ph-caret-down"></i></div>
+                </div>
+
+                <!-- Dark Grid -->
+                <div class="frontend-grid" id="frontend-project-list">
+                    
+                    <!-- FE Project 1 -->
+                    <article class="fe-card dark-panel" data-category="Web Apps" data-aos="zoom-in">
+                        <div class="fe-image-area" style="background: linear-gradient(135deg, #022c22, #064e3b);">
+                            <div class="fe-mockup-header"><i class="ph-fill ph-shopping-bag"></i> ShopHub</div>
+                            <div class="fe-mockup-body">
+                                <h5>Discover Products<br>You'll Love</h5>
+                                <p style="font-size:0.7rem; color: rgba(255,255,255,0.7); margin-bottom: 1rem;">Premium products, great prices and exceptional shopping experience.</p>
+                                <div class="mock-btn small">Shop Now</div>
+                            </div>
+                        </div>
+                        <div class="fe-content">
+                            <div class="fe-title-row">
+                                <h3>E-Commerce Web App</h3>
+                                <button class="bookmark-btn"><i class="ph ph-bookmark-simple"></i></button>
+                            </div>
+                            <p>A modern e-commerce platform with product filtering, cart, checkout and order management.</p>
+                            <div class="fe-tools">
+                                <span class="tool-react">React</span>
+                                <span class="tool-tailwind">Tailwind CSS</span>
+                                <span class="tool-js">JavaScript</span>
+                                <span class="tool-redux">Redux</span>
+                            </div>
+                            <div class="fe-actions">
+                                <a href="#" class="action-link text-green">View Project <i class="ph ph-arrow-right"></i></a>
+                                <button class="share-btn"><i class="ph ph-export"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- FE Project 2 -->
+                    <article class="fe-card dark-panel" data-category="Web Apps" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="fe-image-area" style="background: #f8fafc; color: var(--text-dark);">
+                            <div class="fe-mockup-header" style="color: var(--accent-purple);"><i class="ph-fill ph-kanban"></i> Taskly</div>
+                            <div class="fe-mockup-body">
+                                <h5 style="color: var(--text-dark);">Organize your work<br>and get more done</h5>
+                                <p style="font-size:0.7rem; color: var(--text-muted-dark); margin-bottom: 1rem;">Taskly helps you track tasks, collaborate with your team and hit your goals.</p>
+                                <div class="mock-btn small" style="background: var(--accent-purple); color:white;">Create Task</div>
+                            </div>
+                        </div>
+                        <div class="fe-content">
+                            <div class="fe-title-row">
+                                <h3>Task Management Dashboard</h3>
+                                <button class="bookmark-btn"><i class="ph ph-bookmark-simple"></i></button>
+                            </div>
+                            <p>A clean task management dashboard with real-time updates, team collaboration and analytics.</p>
+                            <div class="fe-tools">
+                                <span class="tool-react">React</span>
+                                <span class="tool-ts">TypeScript</span>
+                                <span class="tool-tailwind">Tailwind CSS</span>
+                                <span class="tool-redux">Redux.js</span>
+                            </div>
+                            <div class="fe-actions">
+                                <a href="#" class="action-link text-green">View Project <i class="ph ph-arrow-right"></i></a>
+                                <button class="share-btn"><i class="ph ph-export"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- FE Project 3 -->
+                    <article class="fe-card dark-panel" data-category="Websites" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="fe-image-area" style="background: linear-gradient(135deg, #1e1b4b, #312e81);">
+                            <div class="fe-mockup-header">NEXORA</div>
+                            <div class="fe-mockup-body">
+                                <h5>Grow your business<br>with Nexora</h5>
+                                <p style="font-size:0.7rem; color: rgba(255,255,255,0.7); margin-bottom: 1rem;">We help startups and companies build amazing digital products.</p>
+                                <div class="mock-btn small">Get Started</div>
+                            </div>
+                        </div>
+                        <div class="fe-content">
+                            <div class="fe-title-row">
+                                <h3>Corporate Landing Page</h3>
+                                <button class="bookmark-btn"><i class="ph ph-bookmark-simple"></i></button>
+                            </div>
+                            <p>Responsive landing page for a SaaS company with modern design and smooth animations.</p>
+                            <div class="fe-tools">
+                                <span class="tool-html">HTML5</span>
+                                <span class="tool-css">CSS3</span>
+                                <span class="tool-js">JavaScript</span>
+                                <span class="tool-redux">Redux</span>
+                            </div>
+                            <div class="fe-actions">
+                                <a href="#" class="action-link text-green">View Project <i class="ph ph-arrow-right"></i></a>
+                                <button class="share-btn"><i class="ph ph-export"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- FE Project 4 -->
+                    <article class="fe-card dark-panel" data-category="Websites" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="fe-image-area" style="background: #0f172a;">
+                            <div class="fe-mockup-header">Portfolio.</div>
+                            <div class="fe-mockup-body">
+                                <p style="font-size:0.7rem; color: var(--accent-purple); margin-bottom: 0.2rem;">Hello, I'm</p>
+                                <h5 style="color: var(--accent-purple); margin-bottom:0.2rem;">Jane Smith</h5>
+                                <p style="font-size:0.7rem; color: white; margin-bottom: 0.5rem;">Front-End Developer</p>
+                                <div class="mock-btn small" style="background: var(--accent-purple); color:white;">View Work</div>
+                            </div>
+                        </div>
+                        <div class="fe-content">
+                            <div class="fe-title-row">
+                                <h3>Developer Portfolio</h3>
+                                <button class="bookmark-btn"><i class="ph ph-bookmark-simple"></i></button>
+                            </div>
+                            <p>Personal portfolio website to showcase projects, skills and experience.</p>
+                            <div class="fe-tools">
+                                <span class="tool-html">HTML5</span>
+                                <span class="tool-css">CSS3</span>
+                                <span class="tool-js">JavaScript</span>
+                                <span class="tool-redux">ScrollReveal</span>
+                            </div>
+                            <div class="fe-actions">
+                                <a href="#" class="action-link text-green">View Project <i class="ph ph-arrow-right"></i></a>
+                                <button class="share-btn"><i class="ph ph-export"></i></button>
+                            </div>
+                        </div>
+                    </article>
+                    
+                </div>
+                
+                <!-- Bottom CTA -->
+                <section class="bottom-cta mt-4" data-aos="zoom-in">
+                    <div class="cta-card dark-panel glow-border-purple">
+                        <div class="cta-left">
+                            <div class="cta-icon-box" style="color:var(--accent-purple); border-color: rgba(139, 92, 246, 0.2);"><i class="ph ph-envelope-open"></i></div>
+                            <div class="cta-text"><h3 style="color:white;">Have a project in mind?</h3><p>Let's work together to build something amazing.</p></div>
+                        </div>
+                        <a href="contact.html" class="btn" style="background: var(--accent-purple); color: white;">Get In Touch <i class="ph ph-paper-plane-tilt"></i></a>
+                    </div>
+                </section>
+                
+            </div>
+        </main>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="index.html#home" class="logo">O<span class="accent-green">E</span></a>
+                <p>© 2026 Oba-Adeleke Ohunoluwa Elias.<br>All rights reserved.</p>
+            </div>
+            
+            <div class="footer-links">
+                <div class="link-group">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html#about">About</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                    </ul>
+                </div>
+                <div class="link-group">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="Oba_Adeleke_CV.pdf" download>Resume</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-connect">
+                <h4>Let's Connect</h4>
+                <div class="social-links small">
+                    <a href="#" aria-label="GitHub"><i class="ph ph-github-logo"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="ph ph-twitter-logo"></i></a>
+                    <a href="contact.html" aria-label="Email"><i class="ph ph-envelope-simple"></i></a>
+                </div>
+            </div>
+
+            <button class="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="Back to Top">
+                <i class="ph ph-arrow-up"></i>
+            </button>
+        </div>
+    </footer>
+
+    <!-- AOS SCRIPT -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 500,
+            easing: 'ease-out-cubic',
+            offset: 100,
+            once: true,
+            mirror: false
+        });
+    </script>
+    <script src="projects.js"></script>
+</body>
+</html>
