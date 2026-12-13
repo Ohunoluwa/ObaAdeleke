@@ -26,12 +26,10 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
 
-        // Automatically close the menu when any page link or Download CV is clicked
         navLinks.forEach(link => {
             link.addEventListener('click', closeMobileMenu);
         });
 
-        // Close mobile drawer on Escape key or when resizing to desktop
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape' && desktopNav.classList.contains('active')) {
                 closeMobileMenu();
@@ -60,50 +58,99 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // --- 3. Contact Form Submission Handler ---
+    // --- 3. Contact Form Submission Handler (Web3Forms) ---
+    const WEB3FORMS_ACCESS_KEY = 'YOUR_WEB3FORMS_ACCESS_KEY';
+
     if (contactForm) {
         const btn = contactForm.querySelector('button[type="submit"]');
         const originalText = btn ? btn.innerHTML : '';
 
-        contactForm.addEventListener('submit', (e) => {
+        // Accessible status message below the form footer
+        const statusMsg = document.createElement('p');
+        statusMsg.setAttribute('role', 'status');
+        statusMsg.setAttribute('aria-live', 'polite');
+        statusMsg.style.cssText = 'margin-top: 0.9rem; font-size: 0.85rem; min-height: 1.2em; transition: opacity 0.25s ease;';
+        contactForm.appendChild(statusMsg);
+
+        function resetButtonState(delay = 3500) {
+            setTimeout(() => {
+                btn.innerHTML = originalText;
+                btn.style.background = '';
+                btn.style.color = '';
+                btn.style.cursor = '';
+                btn.disabled = false;
+                statusMsg.textContent = '';
+            }, delay);
+        }
+
+        contactForm.addEventListener('submit', async (e) => {
             e.preventDefault();
             if (!btn || btn.disabled) return;
 
-            // Structured payload ready for backend/API integration (e.g., Formspree, EmailJS, Supabase)
+            if (WEB3FORMS_ACCESS_KEY === 'b2a5eec8-bf8b-4724-a78e-51fd6fe4f10e') {
+                statusMsg.style.color = '#f87171';
+                statusMsg.textContent = 'Setup required: Add your Web3Forms access key in contact.js.';
+                return;
+            }
+
             const formData = new FormData(contactForm);
+            const rawSubject = formData.get('subject')?.toString().trim() || 'New Portfolio Inquiry';
+
             const payload = {
+                access_key: WEB3FORMS_ACCESS_KEY,
+                from_name: 'Oba-Adeleke Portfolio',
+                subject: `[Portfolio] ${rawSubject}`,
                 name: formData.get('name')?.toString().trim(),
                 email: formData.get('email')?.toString().trim(),
-                subject: formData.get('subject')?.toString().trim(),
                 message: formData.get('message')?.toString().trim(),
-                updates: Boolean(formData.get('updates'))
+                email_updates: formData.get('updates') ? 'Yes' : 'No',
+                botcheck: formData.get('botcheck') || ''
             };
-            void payload;
 
             // Lock button & show loading state
             btn.disabled = true;
             btn.innerHTML = '<i class="ph ph-spinner ph-spin"></i> Sending...';
             btn.style.opacity = '0.75';
             btn.style.cursor = 'not-allowed';
+            statusMsg.textContent = '';
 
-            // Simulate API call delay
-            setTimeout(() => {
-                btn.innerHTML = '<i class="ph ph-check-circle"></i> Message Sent!';
-                btn.style.background = 'var(--accent-green)';
-                btn.style.color = 'var(--bg-dark)';
+            try {
+                const response = await fetch('https://api.web3forms.com/submit', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Accept': 'application/json'
+                    },
+                    body: JSON.stringify(payload)
+                });
+
+                const result = await response.json();
+
+                if (response.ok && result.success) {
+                    btn.innerHTML = '<i class="ph ph-check-circle"></i> Message Sent!';
+                    btn.style.background = 'var(--accent-green)';
+                    btn.style.color = 'var(--bg-dark)';
+                    btn.style.opacity = '1';
+
+                    statusMsg.style.color = 'var(--accent-green)';
+                    statusMsg.textContent = 'Thanks for reaching out! Your message has been delivered.';
+
+                    contactForm.reset();
+                    resetButtonState(3500);
+                } else {
+                    throw new Error(result.message || 'Submission failed.');
+                }
+            } catch (error) {
+                btn.innerHTML = '<i class="ph ph-warning-circle"></i> Failed to Send';
+                btn.style.background = '#ef4444';
+                btn.style.color = '#ffffff';
                 btn.style.opacity = '1';
 
-                contactForm.reset();
+                statusMsg.style.color = '#f87171';
+                statusMsg.textContent = error.message || 'Network error. Please check your connection and try again.';
 
-                // Restore button after 3 seconds
-                setTimeout(() => {
-                    btn.innerHTML = originalText;
-                    btn.style.background = '';
-                    btn.style.color = '';
-                    btn.style.cursor = '';
-                    btn.disabled = false;
-                }, 3000);
-            }, 1500);
+                resetButtonState(4000);
+            }
         });
     }
 });
