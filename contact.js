@@ -59,7 +59,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // --- 3. Contact Form Submission Handler (Web3Forms) ---
-    const WEB3FORMS_ACCESS_KEY = 'YOUR_WEB3FORMS_ACCESS_KEY';
+    const WEB3FORMS_ACCESS_KEY = 'b2a5eec8-bf8b-4724-a78e-51fd6fe4f10e';
 
     if (contactForm) {
         const btn = contactForm.querySelector('button[type="submit"]');
@@ -87,7 +87,7 @@ document.addEventListener('DOMContentLoaded', () => {
             e.preventDefault();
             if (!btn || btn.disabled) return;
 
-            if (WEB3FORMS_ACCESS_KEY === 'b2a5eec8-bf8b-4724-a78e-51fd6fe4f10e') {
+            if (WEB3FORMS_ACCESS_KEY === 'YOUR_WEB3FORMS_ACCESS_KEY') {
                 statusMsg.style.color = '#f87171';
                 statusMsg.textContent = 'Setup required: Add your Web3Forms access key in contact.js.';
                 return;
